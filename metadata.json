@@ -1,0 +1,6 @@
+{
+  "name": "Tushal & Tanya — The Wedding Wardrobe",
+  "description": "An interactive Mughal palace wedding wardrobe and celebration lookbook for Tushal and Tanya, 12 December 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
